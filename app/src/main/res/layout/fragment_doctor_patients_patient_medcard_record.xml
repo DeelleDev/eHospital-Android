@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:layout_margin="5dp">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="fill_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/doctor_patient_medcard_record_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:text="Огляд Кардіолога"
+                        android:textColor="#000000"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageButton
+                        android:id="@+id/doctor_patient_medcard_rename"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="0"
+                        android:background="@drawable/image_edit"
+                        app:layout_constraintStart_toEndOf="@+id/doctor_patient_medcard_record_title" />
+
+                    <ImageButton
+                        android:id="@+id/doctor_patient_medcard_rename_info"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_gravity="center"
+                        android:layout_weight="0"
+                        android:background="#00FFFFFF"
+                        android:backgroundTintMode="src_in"
+                        android:foreground="@android:drawable/ic_menu_help"
+                        android:foregroundGravity="left|center|center_horizontal"
+                        android:foregroundTint="#008DFF"
+                        app:layout_constraintEnd_toEndOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </LinearLayout>
+
+            <androidx.gridlayout.widget.GridLayout
+                android:id="@+id/stationarlayout_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:columnCount="2"
+                app:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Дата народження: "
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+                <TextView
+                    android:id="@+id/stationarlayout_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="01.01.1999"
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Лікар: "
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+                <TextView
+                    android:id="@+id/stationarlayout_doctor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Павлюк В. В."
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical|fill_vertical" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Стан: "
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+                <ImageView
+                    android:id="@+id/stationarlayout_condition_image"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:layout_marginStart="-20dp"
+
+                    app:layout_columnSpan="0"
+                    app:layout_gravity="center|center_vertical"
+                    app:srcCompat="@drawable/image_circle_green" />
+
+                <TextView
+                    android:id="@+id/stationarlayout_condition"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Задовільний"
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Відділення (палата): "
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+                <TextView
+                    android:id="@+id/stationarlayout_department"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Хірургічне відділення (58)"
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_gravity="fill|center_vertical" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Дата госпіталізації: "
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+
+                    android:textStyle="normal"
+                    app:layout_columnSpan="1"
+                    app:layout_gravity="fill_horizontal|center_vertical" />
+
+                <TextView
+                    android:id="@+id/stationarlayout_data"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Хірургічне відділення"
+                    android:textColor="#000000"
+                    android:textSize="14dip"
+                    android:textStyle="normal"
+                    app:layout_gravity="fill|center_vertical" />
+
+
+            </androidx.gridlayout.widget.GridLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_weight="0"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="Симптоми та скарги:"
+                    android:layout_weight="0"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <ImageButton
+                    android:id="@+id/doctor_patient_medcard_add_sympt_info"
+                    android:layout_width="30dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="fill"
+                    android:background="#00FFFFFF"
+                    android:layout_weight="0"
+                    android:backgroundTintMode="src_in"
+                    android:foreground="@android:drawable/ic_menu_help"
+                    android:foregroundGravity="left|center|center_horizontal"
+                    android:foregroundTint="#008DFF"
+                    app:layout_constraintEnd_toEndOf="parent" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#000000"
+                    android:layout_weight="1"
+                    android:textSize="16sp" />
+                <ImageButton
+                    android:id="@+id/doctor_patient_medcard_add_sympt"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="end"
+                    android:layout_weight="0"
+                    android:background="@drawable/image_add" />
+            </LinearLayout>
+
+            <ListView
+                android:id="@+id/doctor_patient_medcard_sympt_list_view"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/design_blue_rounded_border"
+                android:padding="5dp">
+
+            </ListView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="0"
+                    android:text="Діагнози:"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <ImageButton
+                    android:id="@+id/doctor_patient_medcard_add_diagnose_info"
+                    android:layout_width="30dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="fill"
+                    android:background="#00FFFFFF"
+                    android:layout_weight="0"
+                    android:backgroundTintMode="src_in"
+                    android:foreground="@android:drawable/ic_menu_help"
+                    android:foregroundGravity="left|center|center_horizontal"
+                    android:foregroundTint="#008DFF"
+                    app:layout_constraintEnd_toEndOf="parent" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#000000"
+                    android:layout_weight="1"
+                    android:textSize="16sp" />
+
+                <ImageButton
+                    android:id="@+id/doctor_patient_medcard_add_diagnose"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="end"
+                    android:background="@drawable/image_add" />
+            </LinearLayout>
+
+            <ListView
+                android:id="@+id/doctor_patient_medcard_diagnose_list_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/design_blue_rounded_border"
+                android:padding="5dp"></ListView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="0"
+                    android:text="Лікування:"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <ImageButton
+                    android:id="@+id/doctor_patient_medcard_add_liky_info"
+                    android:layout_width="30dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="fill"
+                    android:background="#00FFFFFF"
+                    android:layout_weight="0"
+                    android:backgroundTintMode="src_in"
+                    android:foreground="@android:drawable/ic_menu_help"
+                    android:foregroundGravity="left|center|center_horizontal"
+                    android:foregroundTint="#008DFF"
+                    app:layout_constraintEnd_toEndOf="parent" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="#000000"
+                    android:layout_weight="1"
+                    android:textSize="16sp" />
+
+                <ImageButton
+                    android:id="@+id/doctor_patient_medcard_add_liky"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="end"
+                    android:background="@drawable/image_add" />
+            </LinearLayout>
+
+            <ListView
+                android:id="@+id/doctor_patient_medcard_liky_list_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/design_blue_rounded_border"
+                android:padding="5dp"></ListView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Примітки:"
+
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/editTextTextMultiLineRecord"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/design_black_border"
+                android:ems="10"
+                android:gravity="start|top"
+
+                android:hint="Тут можна записати щось..."
+                android:inputType="textMultiLine"
+                android:padding="5dp"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center"
+
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/doctor_patient_medcard_button"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:text="Закрити період" />
+
+            <ImageButton
+                android:id="@+id/doctor_patient_medcard_button_info"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="#00FFFFFF"
+                android:backgroundTintMode="src_in"
+                android:foreground="@android:drawable/ic_menu_help"
+                android:foregroundGravity="center|center_horizontal"
+                android:foregroundTint="#008DFF" />
+        </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:columnCount="2"
+
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/doctor_patient_department_change_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginEnd="5dp"
+                    android:backgroundTint="#6D84FD"
+                    android:text="Перевести паціента\nу інше відділення"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/doctor_patient_state_change"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginEnd="5dp"
+                    android:textSize="13sp"
+                    android:backgroundTint="#6D84FD"
+                    android:text="Змінити стан пацієнта" />
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/doctor_patient_department_discharge_button"
+                android:layout_width="wrap_content"
+                android:layout_height="53dp"
+                android:layout_gravity="center"
+                android:layout_marginStart="5dp"
+                android:text="Виписати пацієнта"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.core.widget.NestedScrollView>

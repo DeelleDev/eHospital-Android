@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="5dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TableRow
+            android:visibility="gone"
+            android:id="@+id/row_likitext"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            >
+
+
+            <TextView
+                android:id="@+id/patient_medrecord_name_title_liki"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Назва запису: "
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+
+        </TableRow>
+
+                 <EditText
+                     android:visibility="gone"
+                android:id="@+id/patient_medrecord_title_liki"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:textColorHint="#80000000"
+                android:textSize="16sp" />
+
+        <TableRow
+            android:id="@+id/row_sympt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:id="@+id/patient_medrecord_name_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Назва запису: "
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/patient_medrecord_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:hint="Біль у животі"
+                android:inputType="text"
+                android:textColorHint="#80000000"
+                android:textSize="16sp" />
+        </TableRow>
+
+    </TableLayout>
+
+
+
+
+
+</FrameLayout>

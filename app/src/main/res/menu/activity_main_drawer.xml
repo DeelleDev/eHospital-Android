@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/icon_hospital"
+            android:title="Головна" />
+
+
+
+        <item
+            android:id="@+id/nav_admin_personal"
+            android:icon="@drawable/icon_personal"
+            android:title="Персонал" />
+        <item
+            android:id="@+id/nav_admin_timetable"
+            android:icon="@drawable/icon_calendar"
+            android:title="Розклад" />
+
+        <item
+            android:id="@+id/nav_admin_analitycs"
+            android:icon="@drawable/icon_analysis"
+            android:title="Аналітика" />
+
+
+        <item
+            android:id="@+id/nav_doctor_calendar"
+            android:icon="@drawable/icon_calendar"
+            android:title="Календар" />
+        <item
+            android:id="@+id/nav_doctor_patients"
+            android:icon="@drawable/icon_patients"
+            android:title="Пацієнти" />
+        <item
+            android:id="@+id/nav_doctor_patient"
+            android:title="Пацієнт"
+            android:visible="false"/>
+        <item
+            android:id="@+id/nav_doctor_patient_medrecord"
+            android:title="Медичний запис"
+            android:visible="false"/>
+        <item
+            android:id="@+id/nav_doctor_stationar"
+            android:icon="@drawable/icon_stationar"
+            android:title="Стаціонар" />
+        <item
+            android:id="@+id/nav_doctor_operations"
+            android:icon="@drawable/icon_operations"
+            android:title="Операції" />
+
+
+        <item
+            android:id="@+id/nav_patient_medcard"
+            android:icon="@drawable/icon_patients"
+            android:title="Медична картка" />
+        <item
+            android:id="@+id/nav_patient_doctors"
+            android:icon="@drawable/icon_personal"
+            android:title="Лікарі" />
+        <item
+            android:id="@+id/nav_patient_calendar"
+            android:icon="@drawable/icon_calendar"
+            android:title="Мої записи" />
+        <item
+            android:id="@+id/nav_patient_doctor"
+            android:title="Лікар"
+            android:visible="false"/>
+
+        <item
+            android:id="@+id/nav_chat"
+            android:icon="@drawable/icon_chat"
+            android:title="Консультації" />
+        <item
+            android:id="@+id/nav_help"
+            android:icon="@drawable/icon_information"
+            android:title="Справка" />
+        <item
+            android:id="@+id/nav_help_adaptive"
+            android:title="Справка"
+            android:visible="false"/>
+    </group>
+</menu>

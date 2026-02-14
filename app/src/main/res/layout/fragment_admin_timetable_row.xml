@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@+id/col1" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col2" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col3" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col4" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col5" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col6" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col7" android:text="" android:background="@drawable/design_black_border"/>
+    <TextView android:id="@+id/col8" android:text="" android:background="@drawable/design_black_border"/>
+
+</TableRow>

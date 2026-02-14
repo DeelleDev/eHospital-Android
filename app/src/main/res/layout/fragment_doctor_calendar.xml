@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <com.wefika.calendar.CollapseCalendarView
+        android:id="@+id/doctor_calendar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <ListView
+        android:id="@+id/doctor_calendar_list_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+<!--    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:background="#3F51B5"
+        android:gravity="center"
+        android:text="2023/04"
+        android:textColor="#ffffff"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <com.guojunustb.library.WeekHeaderView
+        android:id="@+id/weekheaderview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv_date"
+        app:firstDayOfWeek2="monday"
+        app:headerBackgroundColor="#3F51B5"
+        app:headerDayLabelNormalTextColor="#ffffff"
+        app:headerDayLabelTextSize="20sp"
+        app:headerDayLabelTodayTextColor="@android:color/holo_red_dark"
+        app:headerFocusBackgroundColor="#FFFFFF"
+        app:headerFocusSameDayBackgroundColor="#ffffff"
+        app:headerFocusSameDayTextColor="#FF0000"
+        app:headerFocusTextColor="#000000"
+        app:headerPaddingTop="10dp"
+        app:headerRowGap="30dp"
+        app:headerWeekLabelTextColor="#ffffff"
+        app:headerWeekLabelTextSize="16sp" />
+
+    <com.guojunustb.library.WeekDayView
+        android:id="@+id/weekdayview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/weekheaderview"
+        android:visibility="visible"
+        app:columnGap="8dp"
+        app:dayBackgroundColor="#ffffffff"
+        app:eventTextColor="@color/black"
+        app:headerColumnBackground="#ffffffff"
+        app:headerColumnPadding="8dp"
+        app:headerColumnTextColor="#8f000000"
+        app:headerRowBackgroundColor="#465a65"
+        app:headerRowPadding="12dp"
+        app:hourHeight="60dp"
+        app:noOfVisibleDays="1"
+        app:textSize="12sp"
+        app:todayBackgroundColor="#1848adff"
+        app:todayHeaderTextColor="#2789e4" />-->
+</LinearLayout>

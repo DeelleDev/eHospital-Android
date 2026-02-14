@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.gridlayout.widget.GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    app:columnCount="2"
+    app:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/patients_name_surname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Прізвище - Ім'я "
+        android:textColor="#000000"
+        android:textSize="16dip"
+
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/patients_item_button"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/image_more"
+        android:foregroundTintMode="multiply"
+        app:layout_gravity="end"
+        app:layout_rowSpan="2" />
+
+    <TextView
+        android:id="@+id/patients_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="01.01.1999"
+        android:textSize="16dip"
+        android:textStyle="bold" />
+
+</androidx.gridlayout.widget.GridLayout>
+
+

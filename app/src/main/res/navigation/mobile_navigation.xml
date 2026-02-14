@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.eprog.ehospital.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_chat"
+        android:name="com.eprog.ehospital.ui.chat.ChatFragment"
+        android:label="Консультації"
+        tools:layout="@layout/help" />
+
+    <fragment
+        android:id="@+id/nav_admin_personal"
+        android:name="com.eprog.ehospital.ui.admin.personal.PersonalFragment"
+        android:label="Персонал"
+        tools:layout="@layout/fragment_admin_personal" />
+    <fragment
+        android:id="@+id/nav_admin_timetable"
+        android:name="com.eprog.ehospital.ui.admin.timetable.TimetableFragment"
+        android:label="Розклад"
+        tools:layout="@layout/fragment_admin_timetable" />
+    <fragment
+        android:id="@+id/nav_admin_analitycs"
+        android:name="com.eprog.ehospital.ui.admin.analitycs.AnalitycsFragment"
+        android:label="Персонал"
+        tools:layout="@layout/fragment_admin_analitycs" />
+
+    <fragment
+        android:id="@+id/nav_doctor_calendar"
+        android:name="com.eprog.ehospital.ui.doctor.calendar.CalendarFragment"
+        android:label="Календар"
+        tools:layout="@layout/fragment_doctor_calendar" />
+    <fragment
+        android:id="@+id/nav_doctor_patients"
+        android:name="com.eprog.ehospital.ui.doctor.patients.PatientsFragment"
+        android:label="Пацієнти"
+        tools:layout="@layout/fragment_doctor_patients" />
+    <fragment
+        android:id="@+id/nav_doctor_patient"
+        android:name="com.eprog.ehospital.ui.doctor.patients.patient.PatientFragment"
+        android:label="Пацієнт"
+        tools:layout="@layout/fragment_doctor_patients_patient" />
+    <fragment
+        android:id="@+id/nav_doctor_patient_medrecord"
+        android:name="com.eprog.ehospital.ui.doctor.patients.patient.medcard.MedrecordFragment"
+        android:label="Медична картка"
+        tools:layout="@layout/fragment_doctor_patients_patient_medcard_record" />
+    <fragment
+        android:id="@+id/nav_doctor_stationar"
+        android:name="com.eprog.ehospital.ui.doctor.stationar.StationarFragment"
+        android:label="Стаціонар"
+        tools:layout="@layout/fragment_doctor_stationar" />
+    <fragment
+        android:id="@+id/nav_doctor_operations"
+        android:name="com.eprog.ehospital.ui.doctor.operations.OperationsFragment"
+        android:label="Операції"
+        tools:layout="@layout/help" />
+
+
+    <fragment
+        android:id="@+id/nav_patient_medcard"
+        android:name="com.eprog.ehospital.ui.patient.medcard.MedcardFragment"
+        android:label="Моя медична картка"
+        tools:layout="@layout/fragment_doctor_stationar" />
+    <fragment
+        android:id="@+id/nav_patient_doctors"
+        android:name="com.eprog.ehospital.ui.patient.doctors.DoctorsFragment"
+        android:label="Лікарі"
+        tools:layout="@layout/fragment_doctor_stationar" />
+    <fragment
+        android:id="@+id/nav_patient_calendar"
+        android:name="com.eprog.ehospital.ui.patient.calendar.CalendarFragment"
+        android:label="Мої записи"
+        tools:layout="@layout/fragment_doctor_stationar" />
+    <fragment
+        android:id="@+id/nav_patient_doctor"
+        android:name="com.eprog.ehospital.ui.patient.doctors.doctor.DoctorFragment"
+        android:label="Лікар"
+        tools:layout="@layout/fragment_doctor_stationar" />
+
+
+    <fragment
+        android:id="@+id/nav_help"
+        android:name="com.eprog.ehospital.ui.help.HelpFragment"
+        android:label="Довідка"
+        tools:layout="@layout/help" />
+    <fragment
+        android:id="@+id/nav_help_adaptive"
+        android:name="com.eprog.ehospital.ui.help.HelpFragmentAdaptive"
+        android:label="Довідка"
+        tools:layout="@layout/help" />
+</navigation>

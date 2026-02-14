@@ -1,0 +1,1 @@
+(function() {    var toc =  [{"name":"Створити запис на прийом","type":"item","tilePath":"","description":"","url":"Doctor/Calendar/calendar_add.htm"},{"name":"Змінити статус","type":"item","tilePath":"","description":"","url":"Doctor/Calendar/calendar_status.htm"}];    window.rh.model.publish(rh.consts('KEY_TEMP_DATA'), toc, { sync:true });    })();

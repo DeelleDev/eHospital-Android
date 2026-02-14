@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.gridlayout.widget.GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    app:columnCount="2"
+    app:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/prescription_title"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Огляд Лікаря"        android:textColor="#000000"
+
+        android:textSize="16dip"
+        android:textStyle="bold"
+        app:layout_gravity="fill_horizontal|center_vertical|fill_vertical" />
+
+    <TextView
+        android:id="@+id/prescription_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Використанний"
+        android:textSize="14dip"
+        android:textStyle="bold"
+        android:layout_margin="10dp"
+        app:layout_rowSpan="@integer/material_motion_duration_long_2"
+        app:layout_gravity="center_vertical|end"/>
+    <TextView
+    android:id="@+id/prescription_date"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="01.01.1999"
+        android:textSize="14dip"
+    android:textStyle="bold"
+    app:layout_gravity="fill_horizontal|center_vertical" />
+    <TextView
+        android:id="@+id/prescription_doctor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Терапевт Павлюк Віктор Володимирович"
+        android:textSize="14dip"
+        android:textStyle="bold"
+        app:layout_rowSpan="1"
+        app:layout_gravity="fill_horizontal|center_vertical|fill_vertical" />
+
+
+</androidx.gridlayout.widget.GridLayout>
+
+

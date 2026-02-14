@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ppfml version="2.00" project="eHospital" type="4">
+  <contextmap>
+    
+  </contextmap>
+  <topiclist defaulttopic="First_Topic.htm">
+    
+    <topic>
+      Administrator\about.htm
+    </topic>
+    
+    <topic>
+      login.htm
+    </topic>
+    
+    <topic>
+      Administrator\navigation.htm
+    </topic>
+    
+    <topic>
+      Administrator\Personal\personal.htm
+    </topic>
+    
+    <topic>
+      Administrator\Personal\personal_add.htm
+    </topic>
+    
+    <topic>
+      Administrator\timetable.htm
+    </topic>
+    
+    <topic>
+      Administrator\analitycs.htm
+    </topic>
+    
+    <topic>
+      Doctor\About.htm
+    </topic>
+    
+    <topic>
+      Doctor\navigation.htm
+    </topic>
+    
+    <topic>
+      Doctor\Calendar\calendar.htm
+    </topic>
+    
+    <topic>
+      Doctor\Calendar\calendar_add.htm
+    </topic>
+    
+    <topic>
+      Doctor\Calendar\calendar_status.htm
+    </topic>
+    
+    <topic>
+      Doctor\Patients.htm
+    </topic>
+    
+    <topic>
+      Doctor\Patient\Patient.htm
+    </topic>
+    
+    <topic>
+      Doctor\Patient\PatientAddPrescription.htm
+    </topic>
+    
+    <topic>
+      Doctor\Patient\PatientAddMedrecord.htm
+    </topic>
+    
+    <topic>
+      Doctor\MedRecord.htm
+    </topic>
+    
+    <topic>
+      Doctor\Stationar.htm
+    </topic>
+    
+    <topic>
+      Doctor\Operations.htm
+    </topic>
+    
+    <topic>
+      Doctor\chat.htm
+    </topic>
+    
+    <topic>
+      Patient\About.htm
+    </topic>
+    
+    <topic>
+      Patient\register.htm
+    </topic>
+    
+    <topic>
+      Patient\navigation.htm
+    </topic>
+    
+    <topic>
+      Patient\MedCard.htm
+    </topic>
+    
+    <topic>
+      Patient\Doctors.htm
+    </topic>
+    
+    <topic>
+      Patient\Doctor.htm
+    </topic>
+    
+    <topic>
+      Patient\MyTickets.htm
+    </topic>
+    
+    <topic>
+      Patient\chat.htm
+    </topic>
+    
+    <topic>
+      glossary.htm
+    </topic>
+    
+    <topic>
+      First_Topic.htm
+    </topic>
+    
+  </topiclist>
+  <filenamemap>
+    <filenameentry moniker="wh_languagetype">
+      <filename>
+        ru_RU
+      </filename>
+    </filenameentry>
+    <filenameentry moniker="wh_stoplist">
+      <filename>
+        whxdata/stopwords.xml
+      </filename>
+    </filenameentry>
+    <filenameentry moniker="startpage">
+      <filename>
+        index.htm
+      </filename>
+    </filenameentry>
+        
+  </filenamemap>
+</ppfml>

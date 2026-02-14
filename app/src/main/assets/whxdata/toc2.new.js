@@ -1,0 +1,1 @@
+(function() {    var toc =  [{"name":"Додавання працівників","type":"item","tilePath":"","description":"","url":"Administrator/Personal/personal_add.htm"}];    window.rh.model.publish(rh.consts('KEY_TEMP_DATA'), toc, { sync:true });    })();

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.gridlayout.widget.GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    app:columnCount="3"
+    app:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/personal_icon"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:layout_margin="5dp"
+        app:layout_gravity="fill"
+        app:layout_rowSpan="2"
+        tools:srcCompat="@drawable/image_doctor_m" />
+
+
+    <TextView
+        android:id="@+id/name_surname"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:paddingTop="20dip"
+        android:text="Прізвище - Ім'я "
+        android:textSize="16dip"
+        android:textStyle="bold"
+        app:layout_gravity="fill_horizontal|center_vertical|fill_vertical" />
+
+    <ImageButton
+        android:id="@+id/personal_item_button"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/image_more"
+        android:foregroundTintMode="multiply"
+        app:layout_gravity="center_vertical|end"
+        app:layout_rowSpan="2" />
+
+    <TextView
+        android:id="@+id/specialty"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Спеціалізація"
+        android:textSize="16dip"
+        android:textStyle="bold"
+        app:layout_gravity="fill_horizontal|center_vertical|fill_vertical" />
+</androidx.gridlayout.widget.GridLayout>
+
+
